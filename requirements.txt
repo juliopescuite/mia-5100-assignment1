@@ -1,0 +1,12 @@
+# Core data handling
+pandas>=2.2
+numpy>=1.26
+# Plotting
+matplotlib>=3.8
+seaborn>=0.13
+# Machine learning (scaling, encoding; later parts: Naive Bayes, ensembles, GridSearchCV, k-means)
+scikit-learn>=1.4
+# Optional: run the notebook locally (Colab already has these)
+jupyter>=1.0
+# Gradient-boosting ensemble used in Part 3 (pre-installed in Colab)
+xgboost>=2.0
